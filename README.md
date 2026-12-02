@@ -1,5 +1,5 @@
 # Praktikum-Matematika-Komputasi-3
-Perbandingan Metode Linear Regression dan Random Forest Regressor dalam Prediksi Harga Rumah Menggunakan Dataset House Prices
+# Perbandingan Metode Linear Regression dan Random Forest Regressor dalam Prediksi Harga Rumah Menggunakan Dataset House Prices
 
 Deskripsi
 Proyek ini bertujuan membandingkan performa dua metode Machine Learning, yaitu Linear Regression dan Random Forest Regressor, dalam memprediksi harga rumah.
